@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da Tarefa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+    <table class="table table-bordered">
+        <h1>Detalhes da Tarefa</h1>
+        <tr>
+            <td>Id</td>
+            <td>Título</td>
+            <td>Descrição</td>
+            <td>Data</td>
+            <td>Estado</td>
+        </tr>
+        <tr>
+            <td th:text="${tarefa.id}">Id</td>
+            <td th:text="${tarefa.titulo}">Título</td>
+            <td th:text="${tarefa.descricao}">Descrição</td>
+            <td th:text="${tarefa.data}">Data</td>
+            <td th:text="${tarefa.estado}">Estado</td>  
+        </tr>
+
+        <a th:href="@{/tarefas}">Voltar</a>
+    </table>
+</body>
+</html>
