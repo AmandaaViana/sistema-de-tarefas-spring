@@ -26,7 +26,7 @@
             <input type="text" name="descricao" th:value="${tarefa.descricao}" class="form-control">
             <br>
             <label>Estado:</label>
-            <select name="estado" class="form-control">
+            <select name="estado" class="form-select">
                 <option value="EM_ANDAMENTO" th:selected="${tarefa.estado == 'EM_ANDAMENTO'}">Em andamento</option>
                 <option value="FEITO" th:selected="${tarefa.estado == 'FEITO'}">Feito</option>
                 <option value="CANCELADO" th:selected="${tarefa.estado == 'CANCELADO'}">Cancelado</option>
@@ -34,7 +34,7 @@
             <br>
             <button type="submit" class="btn btn-primary">Atualizar</button>
         </form>
-
+        <a th:href="@{/tarefas}" class="btn btn-secondary mt-2">Voltar</a>
     </div>
 </body>
 
